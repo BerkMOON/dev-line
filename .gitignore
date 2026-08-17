@@ -1,0 +1,12 @@
+node_modules
+dist
+bin
+data/*.db
+data/*.db-*
+.env
+.env.local
+.DS_Store
+*.log
+.vite
+coverage
+apps/api/tmp

@@ -1,0 +1,15 @@
+{
+  "name": "dev-line",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @dev-line/web dev",
+    "dev:web": "pnpm --filter @dev-line/web dev",
+    "dev:api": "cd apps/api && go run ./cmd/server",
+    "build:web": "pnpm --filter @dev-line/web build",
+    "build:api": "cd apps/api && go build -o ../../bin/dev-line-api ./cmd/server"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.4.0"
+}
